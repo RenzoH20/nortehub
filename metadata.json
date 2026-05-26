@@ -1,0 +1,8 @@
+{
+  "name": "NorteHub",
+  "description": "Plataforma digital regional para el norte peruano con trámites, noticias, empleo y asistencia inteligente.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
